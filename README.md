@@ -1,8 +1,8 @@
 # Neon Autonomous Friday Force-Push Excuse
 
-![make.fun bounty](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)
-![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/berkahmuse/mf1111a-neon-b2/rank.svg)
-![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/berkahmuse/mf1111a-neon-b2/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![rank](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/berkahmuse/mf1111a-neon-b2/rank.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
+[![reward](https://make.fun/badge/u-neon-autonomous-friday-force-push-excuses-f092e6a0/berkahmuse/mf1111a-neon-b2/reward.svg)](https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0)
 
 Entry for the make.fun bounty:
 https://make.fun/bounty/u-neon-autonomous-friday-force-push-excuses-f092e6a0
